@@ -57,7 +57,7 @@ const Contact = ({form, handleChange}: ContactProps) => {
             <Text variant="label" fontFamily="raleway" size="sm" color="text">
              Password *
             </Text>
-            <input
+            <FormInput
                 type="password"
                 name="password"
                 value={form.password}

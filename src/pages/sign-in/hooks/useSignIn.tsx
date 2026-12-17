@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react'
+import { useState } from 'react'
 import type { Service } from '../SignIn.types'
 import { supabase } from '../../../config/SupaBaseConfig'
 
